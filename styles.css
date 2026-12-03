@@ -4,3 +4,7 @@
 .section.dark .button.secondary{color:white;border-color:#D2BC97}.section.dark .button.secondary:hover{background:#82455B}.filter{font-size:.875rem}@media(max-width:580px){.filter{font-size:.875rem}.chart-box svg text{font-size:26px}}
 
 .bar-plot{padding-top:5px}.chart-row{display:grid;grid-template-columns:1fr auto;gap:9px 20px;margin-bottom:24px;color:#F1ECEF;font-size:1rem}.chart-row strong{color:white}.bar-track{grid-column:1/-1;background:#A17C8B;border-radius:4px;height:28px;overflow:hidden}.bar-track span{display:block;height:100%;background:#D0D9AB;border-radius:4px}.chart-row:nth-child(2) .bar-track span{background:#B0BF84}.chart-axis{display:flex;justify-content:space-between;font-size:.875rem;color:#F0E7EB}.chart-box figcaption{font-size:.875rem}
+.other-results>li{padding:20px;border:1px solid var(--line,#D7DCCF);border-radius:12px;font-size:1rem;align-self:start}
+.other-results>li:before{display:none}
+.other-results h3{font-size:1.05rem;line-height:1.4;margin:0 0 8px;color:var(--navy,#6B253E)}
+.other-results p{margin:8px 0 0}
